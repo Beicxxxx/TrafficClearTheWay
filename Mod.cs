@@ -25,6 +25,7 @@ namespace ClearTheWay
             AssetDatabase.global.LoadSettings(nameof(ClearTheWay), Setting, new Setting(this));
 
             GameManager.instance.localizationManager.AddSource("en-US", new LocaleEN(Setting));
+            GameManager.instance.localizationManager.AddSource("zh-HANS", new LocaleZH(Setting));
             GameManager.instance.localizationManager.AddSource("de-DE", new LocaleDE(Setting));
 
             // Run right before the vanilla car navigation so our lane-position and
